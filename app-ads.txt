@@ -1,0 +1,3 @@
+# Authorises Idan's AdMob publisher account to sell this developer's in-app ad inventory.
+# Read only from the DOMAIN ROOT of the developer website named in the App Store listing.
+google.com, pub-4924488403083536, DIRECT, f08c47fec0942fa0

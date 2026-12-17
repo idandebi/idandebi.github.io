@@ -1,0 +1,14 @@
+/* No web fonts: a privacy page that calls out to a font host would log the reader's IP with a
+   third party, the very thing the page promises does not happen. */
+:root { --ink:#2b3a44; --soft:#5f7380; --bg:#eef8fb; --card:#ffffff; --rule:#d5e6ec; --link:#d9572b; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e8f2f5; --soft:#a9bcc5; --bg:#132028; --card:#1b2c36; --rule:#2a404c; --link:#ff9a6b; } }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 ui-rounded,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+.card { background:var(--card); border:1px solid var(--rule); border-radius:18px; padding:1.25rem 1.4rem; margin:1rem 0; }
+.app { display:flex; gap:1rem; align-items:center; }
+.app img { width:84px; height:84px; border-radius:20px; }
+h1 { font-size:1.9rem; margin:0 0 .25rem; } h2 { font-size:1.2rem; margin:2rem 0 .5rem; }
+.updated, .soft { color:var(--soft); }
+table { border-collapse:collapse; width:100%; } th,td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top; } th { color:var(--soft); }
+a { color:var(--link); }
